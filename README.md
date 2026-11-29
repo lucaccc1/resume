@@ -9,7 +9,7 @@ LaTeX source code for my professional Curriculum Vitae, maintained under version
 
 The latest compiled version of my resume is always available here:
 
-👉 **[Download Latest PDF](INSERISCI_QUI_IL_TUO_LINK_ATTUALE)**
+👉 **[Download Latest PDF](https://github.com/lucaccc1/resume/raw/main/Luca_Coccia_Resume.pdf)**
 
 ## Automated Build & Local Compilation
 Every push to the main branch triggers a GitHub Actions workflow that compiles the `.tex` source and updates the latest PDF artifact automatically.

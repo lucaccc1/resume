@@ -13,3 +13,7 @@ The latest compiled version of my resume is always available here:
 
 ## Automated Build & Local Compilation
 Every push to the main branch triggers a GitHub Actions workflow that compiles the `.tex` source and updates the latest PDF artifact automatically.
+
+---
+
+© Luca Coccia - personal content, not for reuse.
